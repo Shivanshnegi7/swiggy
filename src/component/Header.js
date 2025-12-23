@@ -39,9 +39,3 @@ return (
 }
 
 
-// first div - swiggy logo and others
-//  sec div - 2 images and other
-//  third div - food delivery / instamart / dineout
-
-
-

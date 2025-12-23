@@ -21,7 +21,6 @@ export default function Restaurant(){
 
    // Shimmer Effect
    if(restroData.length==0){
-    // return <h1 className="text-3xl font-bold ">data is loading...</h1>
 
     return <ShimmerRestaurant/>
    }
@@ -42,26 +41,3 @@ export default function Restaurant(){
 }
 
 
-// shimmer effect => to fool user and show something on screen that make user to think that data is loading
-
-// You need to first visit this URL in your browser:
-
-// 👉 https://cors-anywhere.herokuapp.com/corsdemo
-
-// Open the above link in your browser.
-
-// Click the "Request temporary access" button.
-
-// Then reload your React app and try again.
-
-// cors issue
-
-// when you'll fetch data from swiggy server it will respond it and give you data , but in its header
-// section (Access-Control-Allow-Origin) is off by swiggy itself,if (Access-Control-Allow-Origin) is
-// on that means our browser will give access to us and if its off then browser
-// will not give access to swiggy data.
-// so, to solve this problem we call a third party Server (proxy server), which will fetch data of swiggy
-// and then it'll modify swiggy data's header part (means (Access-Control-Allow-Origin)=>on) and then
-// it'll give that modified data to us and our browser will let us access it.
-
-// proxy server -> "https://cors-anywhere.herokuapp.com/"

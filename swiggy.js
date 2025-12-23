@@ -36,12 +36,3 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
 
 
 
-// You need to first visit this URL in your browser:
-
-// 👉 https://cors-anywhere.herokuapp.com/corsdemo
-
-// Open the above link in your browser.
-
-// Click the "Request temporary access" button.
-
-// Then reload your React app and try again.
